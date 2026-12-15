@@ -18,13 +18,6 @@ const team = [
         image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69788a3c4899adaff8045d41/fcac43cec_MARTA.jpg"
     },
     {
-        name: "Joel Pelach",
-        role: "Odontòleg",
-        specialty: "Odontologia General i Periodòncia",
-        bio: "Odontologia General: Expert en prevenció, diagnòstic i tractament de problemes dentals comuns (càries, neteges, restauracions).\n\nPeriodòncia: Especialista centrat en la salut de les genives i l'os que sosté les dents. S'encarrega de prevenir, diagnosticar i tractar malalties periodontals, assegurant una base sòlida per al seu somriure.",
-        image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69788a3c4899adaff8045d41/e9c555f3b_JOEL.jpg"
-    },
-    {
         name: "Oriol Timoneda",
         role: "Implantòleg",
         specialty: "Especialista en Implantologia",
