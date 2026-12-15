@@ -31,7 +31,7 @@ export default function TeamPreview() {
                     </Reveal>
                 </div>
 
-                <div className="mt-14 grid grid-cols-2 gap-4 md:gap-5 lg:grid-cols-4">
+                <div className="mt-14 grid gap-8 sm:grid-cols-3 sm:gap-4 md:gap-5">
                     {team.map((member, index) => (
                         <Reveal key={member.name} delay={index * 0.06}>
                             <Link to={lp(createPageUrl('Equip'))} className="group block">

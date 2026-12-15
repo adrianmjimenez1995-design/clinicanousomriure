@@ -239,16 +239,6 @@ export const team = [
         image: '/images/MARTA.jpg',
     },
     {
-        name: 'Joel Pelach',
-        role: { ca: 'Odontòleg', es: 'Odontólogo' },
-        specialty: { ca: 'Odontologia general i periodòncia', es: 'Odontología general y periodoncia' },
-        bio: {
-            ca: "Odontologia general: prevenció, diagnòstic i tractament dels problemes dentals més comuns, com les càries, amb neteges i restauracions.\n\nPeriodòncia: cura de la salut de les genives i de l'os que sosté les dents. Prevenim, diagnostiquem i tractem les malalties periodontals per assegurar una base sòlida per al teu somriure.",
-            es: 'Odontología general: prevención, diagnóstico y tratamiento de los problemas dentales más comunes, como las caries, con limpiezas y restauraciones.\n\nPeriodoncia: cuidado de la salud de las encías y del hueso que sostiene los dientes. Prevenimos, diagnosticamos y tratamos las enfermedades periodontales para asegurar una base sólida para tu sonrisa.',
-        },
-        image: '/images/JOEL.jpg',
-    },
-    {
         name: 'Oriol Timoneda',
         role: { ca: 'Implantòleg', es: 'Implantólogo' },
         specialty: { ca: 'Implantologia', es: 'Implantología' },

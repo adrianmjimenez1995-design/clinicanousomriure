@@ -104,7 +104,7 @@ export default function Equip() {
 
             <section className="py-20 md:py-28">
                 <Container>
-                    <div className="grid gap-6 lg:grid-cols-2">
+                    <div className="mx-auto grid max-w-4xl gap-6">
                         {team.map((member, index) => (
                             <TeamCard key={member.name} member={member} index={index} />
                         ))}
